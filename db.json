@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "email": "test@example.com",
+      "password": "$2a$10$tqfyoWkx1n0.S3oj.9p5gOinmxX66erVW/IqlUkGf6Db61lic30tS",
+      "id": 1
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Купить продукты",
+      "description": "Молоко, хлеб, сыр",
+      "completed": false,
+      "createdAt": "2025-10-01T12:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Сделать домашнюю работу",
+      "description": "По практической работе №18",
+      "completed": true,
+      "createdAt": "2025-10-02T14:00:00Z"
+    }
+  ]
+}
